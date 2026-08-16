@@ -1,0 +1,7 @@
+pypdf2
+pdfplumber
+sentence-transformers
+pinecone-python-client
+google-generativeai
+streamlit
+python-dotenv
