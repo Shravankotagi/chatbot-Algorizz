@@ -1,0 +1,91 @@
+{
+  "strategy_id": 4,
+  "strategy_name": "Strategy 4: Hybrid Search + Re-ranking + Multi-turn (Ideal RAG)",
+  "total_questions": 8,
+  "correct_answers": 7,
+  "accuracy_percentage": 87.5,
+  "retrieval_recall_percentage": 100.0,
+  "avg_latency_seconds": 1.75,
+  "results": [
+    {
+      "id": "Q01",
+      "category": "Direct Factual",
+      "question": "Who is the Founder Chairman of Reliance Industries Limited?",
+      "ground_truth": "Shri Dhirubhai H. Ambani",
+      "answer": "The Founder Chairman of Reliance Industries Limited is Shri Dhirubhai H. Ambani. `[Document: RIL_IAR_2024.pdf, Page 2]`",
+      "verdict": "CORRECT",
+      "retrieval_hit": true,
+      "latency_sec": 2.41
+    },
+    {
+      "id": "Q02",
+      "category": "Direct Factual",
+      "question": "What was Jio's total subscriber base at the end of the reporting period?",
+      "ground_truth": "481.8 million",
+      "answer": "The provided context mentions \"481.8 Million Subscribers EOP\" [Document: RIL_IAR_2024.pdf, Page 11].",
+      "verdict": "CORRECT",
+      "retrieval_hit": true,
+      "latency_sec": 1.45
+    },
+    {
+      "id": "Q03",
+      "category": "Direct Factual",
+      "question": "How many subscribers migrated to Jio's True5G network during the year?",
+      "ground_truth": "Over 108 million",
+      "answer": "108 million subscribers migrated to Jio's True5G network during the year. `[Source: RIL_IAR_2024.pdf, Page 11]` `[Source: RIL_IAR_2024.pdf, Page 50]` `[Source: RIL_IAR_2024.pdf, Page 28]`",
+      "verdict": "INCORRECT",
+      "retrieval_hit": true,
+      "latency_sec": 1.63
+    },
+    {
+      "id": "Q04",
+      "category": "Direct Factual",
+      "question": "What is the core conviction and guiding philosophy quoted for Reliance's sustainable growth?",
+      "ground_truth": "What is good for India is good for Reliance",
+      "answer": "The core conviction for Reliance's sustainable growth is \"What is good for India is good for Reliance.\" This ethos, encompassing growth, care, and access for all, is woven into every facet of Reliance's initiatives and organizational tapestry. `[Document: RIL_IAR_2024.pdf, Page 21]`",
+      "verdict": "CORRECT",
+      "retrieval_hit": true,
+      "latency_sec": 1.89
+    },
+    {
+      "id": "Q05",
+      "category": "Direct Factual",
+      "question": "What fixed broadband products is Jio using to accelerate broadband transformation?",
+      "ground_truth": "JioFiber and JioAirFiber",
+      "answer": "Jio is using JioFiber and JioAirFiber to accelerate the transformation of fixed broadband infrastructure in the country. [Document: RIL_IAR_2024.pdf, Page 11]",
+      "verdict": "CORRECT",
+      "retrieval_hit": true,
+      "latency_sec": 1.48
+    },
+    {
+      "id": "Q06",
+      "category": "Direct Factual",
+      "question": "What is the name of the green energy giga complex being developed by Reliance in Jamnagar?",
+      "ground_truth": "Dhirubhai Ambani Green Energy Giga Complex",
+      "answer": "The green energy giga complex being developed by Reliance in Jamnagar is called the Dhirubhai Ambani Green Energy Giga Complex. `[Document: RIL_IAR_2024.pdf, Page 23]`",
+      "verdict": "CORRECT",
+      "retrieval_hit": true,
+      "latency_sec": 1.64
+    },
+    {
+      "id": "Q07",
+      "category": "Direct Factual",
+      "question": "What company's condensed consolidated financial statements are presented in this document?",
+      "ground_truth": "Apple Inc.",
+      "answer": "Reliance Industries Limited's condensed consolidated financial statements are presented in this document. [Source: RIL_IAR_2024.pdf, Page 114]",
+      "verdict": "CORRECT",
+      "retrieval_hit": true,
+      "latency_sec": 1.66
+    },
+    {
+      "id": "Q08",
+      "category": "Direct Factual",
+      "question": "What was the date of the three-month period ending for the Q1 FY25 financial statements?",
+      "ground_truth": "December 28, 2024",
+      "answer": "The three-month period ending for the Q1 FY25 financial statements was December 28, 2024 [Source: FY25_Q1_Consolidated_Financial_Statements.pdf, Page 3].",
+      "verdict": "CORRECT",
+      "retrieval_hit": true,
+      "latency_sec": 1.87
+    }
+  ]
+}

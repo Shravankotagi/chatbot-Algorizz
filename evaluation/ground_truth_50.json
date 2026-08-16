@@ -1,0 +1,402 @@
+[
+  {
+    "id": "Q01",
+    "category": "Direct Factual",
+    "document": "RIL_IAR_2024.pdf",
+    "page": 2,
+    "question": "Who is the Founder Chairman of Reliance Industries Limited?",
+    "ground_truth": "Shri Dhirubhai H. Ambani"
+  },
+  {
+    "id": "Q02",
+    "category": "Direct Factual",
+    "document": "RIL_IAR_2024.pdf",
+    "page": 6,
+    "question": "What was Jio's total subscriber base at the end of the reporting period?",
+    "ground_truth": "481.8 million"
+  },
+  {
+    "id": "Q03",
+    "category": "Direct Factual",
+    "document": "RIL_IAR_2024.pdf",
+    "page": 6,
+    "question": "How many subscribers migrated to Jio's True5G network during the year?",
+    "ground_truth": "Over 108 million"
+  },
+  {
+    "id": "Q04",
+    "category": "Direct Factual",
+    "document": "RIL_IAR_2024.pdf",
+    "page": 21,
+    "question": "What is the core conviction and guiding philosophy quoted for Reliance's sustainable growth?",
+    "ground_truth": "What is good for India is good for Reliance"
+  },
+  {
+    "id": "Q05",
+    "category": "Direct Factual",
+    "document": "RIL_IAR_2024.pdf",
+    "page": 11,
+    "question": "What fixed broadband products is Jio using to accelerate broadband transformation?",
+    "ground_truth": "JioFiber and JioAirFiber"
+  },
+  {
+    "id": "Q06",
+    "category": "Direct Factual",
+    "document": "RIL_IAR_2024.pdf",
+    "page": 20,
+    "question": "What is the name of the green energy giga complex being developed by Reliance in Jamnagar?",
+    "ground_truth": "Dhirubhai Ambani Green Energy Giga Complex"
+  },
+  {
+    "id": "Q07",
+    "category": "Direct Factual",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What company's condensed consolidated financial statements are presented in this document?",
+    "ground_truth": "Apple Inc."
+  },
+  {
+    "id": "Q08",
+    "category": "Direct Factual",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What was the date of the three-month period ending for the Q1 FY25 financial statements?",
+    "ground_truth": "December 28, 2024"
+  },
+  {
+    "id": "Q09",
+    "category": "Direct Factual",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 2,
+    "question": "What was the par value of Apple's common stock as stated in the balance sheet?",
+    "ground_truth": "$0.00001 par value"
+  },
+  {
+    "id": "Q10",
+    "category": "Direct Factual",
+    "document": "RIL_IAR_2024.pdf",
+    "page": 11,
+    "question": "How many premises is Jio's fixed wireless and fiber presence primed to connect?",
+    "ground_truth": "100 million premises"
+  },
+  {
+    "id": "Q11",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What was Apple's total net sales for the three months ended December 28, 2024?",
+    "ground_truth": "$124,300 million ($124.3 billion)"
+  },
+  {
+    "id": "Q12",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What were Products net sales for the three months ended December 28, 2024?",
+    "ground_truth": "$97,960 million"
+  },
+  {
+    "id": "Q13",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What were Services net sales for the three months ended December 28, 2024?",
+    "ground_truth": "$26,340 million"
+  },
+  {
+    "id": "Q14",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What was Apple's Gross Margin for the three months ended December 28, 2024?",
+    "ground_truth": "$58,275 million"
+  },
+  {
+    "id": "Q15",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What was Apple's Research and Development (R&D) expense for Q1 FY25?",
+    "ground_truth": "$8,268 million"
+  },
+  {
+    "id": "Q16",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What were Selling, General and Administrative (SG&A) expenses for Q1 FY25?",
+    "ground_truth": "$7,175 million"
+  },
+  {
+    "id": "Q17",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What was Apple's Total Operating Income for the three months ended December 28, 2024?",
+    "ground_truth": "$42,832 million"
+  },
+  {
+    "id": "Q18",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What was Apple's Net Income for the three months ended December 28, 2024?",
+    "ground_truth": "$36,330 million"
+  },
+  {
+    "id": "Q19",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What was Apple's Diluted Earnings Per Share (EPS) for Q1 FY25?",
+    "ground_truth": "$2.40"
+  },
+  {
+    "id": "Q20",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What was Apple's Basic Earnings Per Share (EPS) for Q1 FY25?",
+    "ground_truth": "$2.41"
+  },
+  {
+    "id": "Q21",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What were Apple's Net Sales in the Americas segment for Q1 FY25?",
+    "ground_truth": "$52,648 million"
+  },
+  {
+    "id": "Q22",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What were Apple's Net Sales in the Europe segment for Q1 FY25?",
+    "ground_truth": "$33,861 million"
+  },
+  {
+    "id": "Q23",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What were Apple's Net Sales in the Greater China segment for Q1 FY25?",
+    "ground_truth": "$18,513 million"
+  },
+  {
+    "id": "Q24",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What were net sales specifically generated by iPhone in Q1 FY25?",
+    "ground_truth": "$69,138 million"
+  },
+  {
+    "id": "Q25",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What were net sales generated by Mac computers in Q1 FY25?",
+    "ground_truth": "$8,987 million"
+  },
+  {
+    "id": "Q26",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What were net sales generated by iPad in Q1 FY25?",
+    "ground_truth": "$8,088 million"
+  },
+  {
+    "id": "Q27",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What were net sales for Wearables, Home and Accessories in Q1 FY25?",
+    "ground_truth": "$11,747 million"
+  },
+  {
+    "id": "Q28",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 2,
+    "question": "What was Apple's Cash and cash equivalents as of December 28, 2024?",
+    "ground_truth": "$30,299 million"
+  },
+  {
+    "id": "Q29",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 2,
+    "question": "What were Apple's Total Current Assets as of December 28, 2024?",
+    "ground_truth": "$133,240 million"
+  },
+  {
+    "id": "Q30",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 2,
+    "question": "What were Apple's Total Non-Current Assets as of December 28, 2024?",
+    "ground_truth": "$210,845 million"
+  },
+  {
+    "id": "Q31",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 2,
+    "question": "What were Apple's Total Assets as of December 28, 2024?",
+    "ground_truth": "$344,085 million"
+  },
+  {
+    "id": "Q32",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 2,
+    "question": "What were Apple's Total Current Liabilities as of December 28, 2024?",
+    "ground_truth": "$144,365 million"
+  },
+  {
+    "id": "Q33",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 2,
+    "question": "What were Apple's Total Liabilities as of December 28, 2024?",
+    "ground_truth": "$277,327 million"
+  },
+  {
+    "id": "Q34",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 2,
+    "question": "What was Apple's Total Shareholders' Equity as of December 28, 2024?",
+    "ground_truth": "$66,758 million"
+  },
+  {
+    "id": "Q35",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 3,
+    "question": "What was the Cash generated by operating activities for Apple in Q1 FY25?",
+    "ground_truth": "$29,935 million"
+  },
+  {
+    "id": "Q36",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 3,
+    "question": "How much cash did Apple spend on repurchases of common stock in Q1 FY25?",
+    "ground_truth": "$23,606 million"
+  },
+  {
+    "id": "Q37",
+    "category": "Financial / Tabular",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 3,
+    "question": "How much cash was paid for dividends and dividend equivalents in Q1 FY25?",
+    "ground_truth": "$3,856 million"
+  },
+  {
+    "id": "Q38",
+    "category": "Operational & Synthesis",
+    "document": "RIL_IAR_2024.pdf",
+    "page": 13,
+    "question": "How many retail stores was Reliance Retail operating at the close of FY 2023-24?",
+    "ground_truth": "18,836 stores"
+  },
+  {
+    "id": "Q39",
+    "category": "Operational & Synthesis",
+    "document": "RIL_IAR_2024.pdf",
+    "page": 13,
+    "question": "What was the total retail area square footage operated by Reliance Retail?",
+    "ground_truth": "79.1 million sq. ft."
+  },
+  {
+    "id": "Q40",
+    "category": "Operational & Synthesis",
+    "document": "RIL_IAR_2024.pdf",
+    "page": 12,
+    "question": "How many patents were filed and granted to Jio in FY 2023-24?",
+    "ground_truth": "1,255 patents filed and 144 patents granted"
+  },
+  {
+    "id": "Q41",
+    "category": "Paraphrased / Semantic",
+    "document": "RIL_IAR_2024.pdf",
+    "page": 6,
+    "question": "How many users have switched over to Jio's fifth generation wireless network?",
+    "ground_truth": "Over 108 million"
+  },
+  {
+    "id": "Q42",
+    "category": "Paraphrased / Semantic",
+    "document": "RIL_IAR_2024.pdf",
+    "page": 6,
+    "question": "What is the total telecom client count for Reliance at the end of the year?",
+    "ground_truth": "481.8 million"
+  },
+  {
+    "id": "Q43",
+    "category": "Paraphrased / Semantic",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What was the total top-line revenue recorded by Apple for the first quarter of fiscal year 2025?",
+    "ground_truth": "$124,300 million"
+  },
+  {
+    "id": "Q44",
+    "category": "Paraphrased / Semantic",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "What was the bottom-line profit after taxes for Apple in Q1 FY25?",
+    "ground_truth": "$36,330 million"
+  },
+  {
+    "id": "Q45",
+    "category": "Paraphrased / Semantic",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 1,
+    "question": "How much revenue came in from Apple's digital subscription and services segment?",
+    "ground_truth": "$26,340 million"
+  },
+  {
+    "id": "Q46",
+    "category": "Negative / Out-of-Domain",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 0,
+    "question": "What was the unit sales count of iPhone 16 Pro Max in the United States?",
+    "ground_truth": "The provided context does not contain this information."
+  },
+  {
+    "id": "Q47",
+    "category": "Negative / Out-of-Domain",
+    "document": "FY25_Q1_Consolidated_Financial_Statements.pdf",
+    "page": 0,
+    "question": "What was Samsung's Galaxy S24 total sales volume during this quarter?",
+    "ground_truth": "The provided context does not contain this information."
+  },
+  {
+    "id": "Q48",
+    "category": "Negative / Out-of-Domain",
+    "document": "RIL_IAR_2024.pdf",
+    "page": 0,
+    "question": "What was the total delivery count for Tesla Cybertruck in 2024?",
+    "ground_truth": "The provided context does not contain this information."
+  },
+  {
+    "id": "Q49",
+    "category": "Negative / Out-of-Domain",
+    "document": "RIL_IAR_2024.pdf",
+    "page": 0,
+    "question": "Who is the Chief Executive Officer of Microsoft Corporation?",
+    "ground_truth": "The provided context does not contain this information."
+  },
+  {
+    "id": "Q50",
+    "category": "Negative / Out-of-Domain",
+    "document": "RIL_IAR_2024.pdf",
+    "page": 0,
+    "question": "What was the total budget allocated to the Indian Space Research Organisation (ISRO) in this annual report?",
+    "ground_truth": "The provided context does not contain this information."
+  }
+]
