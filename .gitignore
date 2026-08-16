@@ -1,0 +1,21 @@
+# Environment & Secrets
+.env
+.env.local
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Streamlit
+.streamlit/
+
+# Temporary files
+temp_*
+*.tmp
